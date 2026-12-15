@@ -2,7 +2,7 @@
 
 A tiny desktop app: paste a YouTube link, press **Download MP3**, and the song is saved to your **Downloads** folder.
 
-Works on **Windows** and **Mac**. It installs everything it needs by itself (including Python if it's missing on Windows) and keeps itself up to date.
+Works on **Windows** and **Mac**. It installs everything it needs by itself (including Python on Windows, if it's missing or too old) and keeps itself up to date.
 
 ## Install
 

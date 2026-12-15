@@ -7,7 +7,7 @@ if [ -w /Applications ]; then APPS=/Applications; else APPS="$HOME/Applications"
 BUNDLE="$APPS/YouTube to MP3.app"
 
 echo "Installing YouTube to MP3..."
-command -v python3 >/dev/null || { echo "Install Python from python.org first, then run this again."; open https://www.python.org/downloads/; read < /dev/tty; exit 1; }
+python3 -c "import sys; sys.exit(sys.version_info < (3, 11))" 2>/dev/null || { echo "Python 3.11 or newer is needed. Install it from python.org, then run this again."; open https://www.python.org/downloads/; read < /dev/tty; exit 1; }
 
 echo "Copying files..."
 mkdir -p "$APPDIR"
