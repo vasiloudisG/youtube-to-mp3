@@ -19,6 +19,12 @@ Works on **Windows** and **Mac**. It installs everything it needs by itself (inc
 
 A red **YouTube to MP3** icon appears on the desktop and in the Start menu.
 
+**Or from cmd** (if PowerShell shows `>>` and does nothing): press the **Windows key**, type `cmd`, press **Enter**, then paste:
+
+```bat
+powershell -NoProfile -ExecutionPolicy Bypass -Command "irm https://raw.githubusercontent.com/vasiloudisG/youtube-to-mp3/main/install.ps1 | iex"
+```
+
 ### Mac
 
 Open **Terminal**, paste this line and press **Enter**:
